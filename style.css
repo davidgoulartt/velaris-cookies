@@ -1,0 +1,159 @@
+header{
+  background: linear-gradient(135deg, #8b4513, #c96f32);
+  color: white;
+  padding: 20px 40px;
+}
+
+.topo{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.topo h1{
+  font-size: 1.8rem;
+}
+
+nav{
+  display: flex;
+  gap: 20px;
+}
+
+nav a{
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover{
+  color: #ffe3c4;
+}
+
+/* Hero */
+.hero{
+  text-align: center;
+  margin-top: 40px;
+}
+
+.hero h2{
+  font-size: 2rem;
+}
+
+.hero p{
+  margin: 10px 0 20px;
+}
+
+.btn{
+  background: white;
+  color: #8b4513;
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background:#fff8f2;
+  color:#333;
+}
+
+/* HEADER */
+header{
+  background: linear-gradient(135deg, #8b4513, #c96f32);
+  color:white;
+  text-align:center;
+  padding:60px 20px;
+}
+
+header h1{
+  font-size:2.5rem;
+}
+
+header p{
+  margin:10px 0 20px;
+}
+
+.btn{
+  background:white;
+  color:#8b4513;
+  padding:12px 25px;
+  border-radius:25px;
+  text-decoration:none;
+  font-weight:bold;
+}
+
+/* PRODUTOS */
+.produtos{
+  padding:40px 20px;
+  text-align:center;
+}
+
+.produtos h2{
+  margin-bottom:30px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap:20px;
+  max-width:1200px;
+  margin:auto;
+}
+
+.card{
+  background:white;
+  border-radius:12px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.08);
+  padding:15px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+.card img{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+.card h3{
+  margin:10px 0 5px;
+}
+
+.price{
+  color:#c96f32;
+  font-weight:bold;
+  margin-bottom:10px;
+}
+
+/* FOOTER */
+footer{
+  background:#8b4513;
+  color:white;
+  text-align:center;
+  padding:25px 10px;
+  margin-top:40px;
+}
+
+.whatsapp{
+  display:inline-block;
+  margin-top:10px;
+  background:#25D366;
+  color:white;
+  padding:10px 20px;
+  border-radius:20px;
+  text-decoration:none;
+  font-weight:bold;
+}
